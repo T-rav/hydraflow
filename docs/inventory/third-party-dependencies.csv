@@ -44,7 +44,7 @@ Python (PyPI),packaging,26.0,Apache-2.0 OR BSD-2-Clause,transitive,(root),
 Python (PyPI),paginate,0.5.7,MIT,transitive,(root),
 Python (PyPI),pathspec,1.1.0,Mozilla Public License 2.0 (MPL 2.0),transitive,(root),weak copyleft (file-level; MPL/EPL style)
 Python (PyPI),platformdirs,4.9.6,MIT,transitive,(root),
-Python (PyPI),playwright,1.58.0,UNKNOWN,transitive,(root),unknown
+Python (PyPI),playwright,1.58.0,UNKNOWN,transitive,(root),"resolved: Apache-2.0; license not declared in PyPI metadata (confirmed by Travis Frisinger, 2026-12-08)"
 Python (PyPI),pluggy,1.6.0,MIT,transitive,(root),
 Python (PyPI),py,1.11.0,MIT license,transitive,(root),
 Python (PyPI),pydantic,2.12.5,MIT,direct,(root),

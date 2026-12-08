@@ -49,7 +49,6 @@ Strong copyleft (GPL, LGPL, AGPL and similar), weak file-level copyleft (MPL, EP
 | certifi | 2026.1.4 | MPL-2.0 | transitive | (root) | weak copyleft (file-level; MPL/EPL style) |
 | hypothesis | 6.151.9 | MPL-2.0 | direct | (root) | weak copyleft (file-level; MPL/EPL style) |
 | pathspec | 1.1.0 | Mozilla Public License 2.0 (MPL 2.0) | transitive | (root) | weak copyleft (file-level; MPL/EPL style) |
-| playwright | 1.58.0 | UNKNOWN | transitive | (root) | unknown |
 | pytest-base-url | 2.1.0 | Mozilla Public License 2.0 (MPL 2.0) | transitive | (root) | weak copyleft (file-level; MPL/EPL style) |
 | pytest-rerunfailures | 16.1 | MPL-2.0 | direct | (root) | weak copyleft (file-level; MPL/EPL style) |
 | lightningcss | 1.32.0 | MPL-2.0 | transitive (dev) | src/ui | weak copyleft (file-level; MPL/EPL style) |
@@ -64,6 +63,14 @@ Strong copyleft (GPL, LGPL, AGPL and similar), weak file-level copyleft (MPL, EP
 | lightningcss-linux-x64-musl | 1.32.0 | MPL-2.0 | transitive (dev) | src/ui | weak copyleft (file-level; MPL/EPL style) |
 | lightningcss-win32-arm64-msvc | 1.32.0 | MPL-2.0 | transitive (dev) | src/ui | weak copyleft (file-level; MPL/EPL style) |
 | lightningcss-win32-x64-msvc | 1.32.0 | MPL-2.0 | transitive (dev) | src/ui | weak copyleft (file-level; MPL/EPL style) |
+
+### Reviewed and resolved
+
+Flagged entries that a person has reviewed. Decisions are recorded in `resolutions.json`.
+
+| Package | Version | License | Scope | Used in | Flag |
+|---|---|---|---|---|---|
+| playwright | 1.58.0 | UNKNOWN | transitive | (root) | resolved: Apache-2.0; license not declared in PyPI metadata (confirmed by Travis Frisinger, 2026-12-08) |
 
 ## Container base images
 
@@ -152,7 +159,7 @@ Strong copyleft (GPL, LGPL, AGPL and similar), weak file-level copyleft (MPL, EP
 | paginate | 0.5.7 | MIT | transitive | (root) |  |
 | pathspec | 1.1.0 | Mozilla Public License 2.0 (MPL 2.0) | transitive | (root) | weak copyleft (file-level; MPL/EPL style) |
 | platformdirs | 4.9.6 | MIT | transitive | (root) |  |
-| playwright | 1.58.0 | UNKNOWN | transitive | (root) | unknown |
+| playwright | 1.58.0 | UNKNOWN | transitive | (root) | resolved: Apache-2.0; license not declared in PyPI metadata (confirmed by Travis Frisinger, 2026-12-08) |
 | pluggy | 1.6.0 | MIT | transitive | (root) |  |
 | py | 1.11.0 | MIT license | transitive | (root) |  |
 | pydantic | 2.12.5 | MIT | direct | (root) |  |
